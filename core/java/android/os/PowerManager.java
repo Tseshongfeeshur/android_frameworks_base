@@ -1808,14 +1808,13 @@ public final class PowerManager {
         }
     }
 
-    /**
+     /**
      * Forces the display with the supplied displayId to turn on only if nothing is blocking the
      * proximity sensor.
      *
      * @see #wakeUp
-     *
-     * @hide
      */
+    @android.annotation.Hide
     public void wakeUpWithProximityCheck(long time, @WakeReason int reason, String details,
             int displayId) {
         try {
